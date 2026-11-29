@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (2026-11-29)
+
+- The image boot smoke test passes `VGI_BEARER_TOKENS` in its required `token=principal` form, so
+  release images publish (0.3.1 got none). No code changes.
+
 ## 0.3.1 (2026-11-28)
 
 - Docker images are built and published on release tags again (0.3.0 got none). The image boot
