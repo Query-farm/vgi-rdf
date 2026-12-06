@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3 (2026-12-06)
+
+- Dependency updates:
+  - Bump the python group with 3 updates (#8)
+
 ## 0.3.2 (2026-11-29)
 
 - The image boot smoke test passes `VGI_BEARER_TOKENS` in its required `token=principal` form, so
